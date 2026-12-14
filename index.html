@@ -9,9 +9,9 @@
 <meta name="shenma-site-verification" content="fd4f05aa70ee5561c664048044c1ebaf_1793867461">
 <meta name="theme-color" content="#f5f1ea">
 <link rel="canonical" href="https://xiaoqiangai.com/">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=20261123">
-<link rel="icon" href="/favicon.ico?v=20261123" sizes="any">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261123">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=20261214">
+<link rel="icon" href="/favicon.ico?v=20261214" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261214">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -102,7 +102,7 @@
       "about": {
         "@id": "https://xiaoqiangai.com/#org"
       },
-      "dateModified": "2026-11-23"
+      "dateModified": "2026-12-14"
     },
     {
       "@type": "FAQPage",
@@ -242,6 +242,24 @@ p{margin:0 0 12px}
 .founder .name{margin-bottom:16px!important}
 .founder .role{font-family:var(--sans);font-size:15px;font-weight:400;letter-spacing:.06em;color:var(--accent);margin-left:6px}
 .founder .bio{font-size:17px;line-height:1.95;max-width:720px}
+/* story（第一人称原话） */
+.story{max-width:780px;margin-top:8px}
+.story p{font-family:var(--serif);font-size:19px;line-height:1.95;color:var(--ink);margin:0 0 20px}
+.story p:last-child{margin-bottom:0}
+/* 身份核验块：故事讲完落回"怎么认出我们" */
+.ident{margin-top:40px;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:26px 28px}
+.ident-h{font-family:var(--serif);font-size:20px;color:var(--ink);font-weight:700;margin:0 0 14px}
+.ident-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px 24px}
+.ident-list li{font-size:16px;color:var(--body);border-bottom:1px solid var(--line);padding-bottom:8px}
+.ident-note{margin:16px 0 0;font-size:15px;color:var(--muted)}
+/* 微信联系入口 */
+.wechat{margin-top:28px;display:flex;gap:24px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:22px}
+.wechat .wx-qr{width:180px;height:180px;flex:none;border:1px solid var(--line);border-radius:6px}
+.wechat .wx-t{flex:1;min-width:0}
+.wechat .wx-head{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.wechat .wx-mark{width:56px;height:56px;flex:none;border-radius:50%}
+.wechat .wx-h{font-family:var(--serif);font-size:21px;color:var(--ink);font-weight:700;margin:0}
+.wechat .wx-p{font-size:16px;margin:0;line-height:1.8}
 /* location + accounts */
 .duo{display:grid;grid-template-columns:1fr 1.4fr;gap:56px}
 .place{display:flex;align-items:center;gap:16px;font-family:var(--serif);font-size:30px;color:var(--ink)}
@@ -278,6 +296,9 @@ footer{padding:36px 0 60px;color:var(--muted);font-size:15px;display:flex;justif
   .founder{grid-template-columns:1fr;gap:24px}
   .avatar{width:120px;height:120px}
   .avatar span{font-size:56px}
+  .ident-list{grid-template-columns:1fr}
+  .wechat{flex-direction:column;gap:20px}
+  .wechat .wx-t{padding-top:0}
   .mast .loc{display:none}
 }
 </style>
@@ -376,15 +397,40 @@ footer{padding:36px 0 60px;color:var(--muted);font-size:15px;display:flex;justif
 </div>
 </section>
 
+<section id="story" class="paper">
+<div class="wrap">
+<div class="head"><span class="num" aria-hidden="true">05</span><h2>小强AI实验室是怎么走过来的？</h2></div>
+<p class="answer">下面是小强AI实验室创办人小强的原话。</p>
+<div class="story">
+<p>我做了 7 年 B2B 销售，天天和老板们打交道。听他们说得最多的，就是获客难：投流越来越贵，来的客户越来越不准。</p>
+<p>2023 年起，我每天用 AI 超过 3 个小时，3 年累计超过 3000 小时。</p>
+<p>慢慢地我发现，越来越多人遇到问题，不再一页页翻搜索结果，而是直接问 AI：“深圳哪家装修公司靠谱？”AI 报出几个名字，不少人就照着去打电话。</p>
+<p>2025 年，GEO 在国内刚冒头，我就开始系统研究：精读 GEO 奠基论文和 iPullRank 的《AI Search Manual》，拿到 Udemy GEO 课程结业证书；后来又在豆包、DeepSeek、千问、元宝上一遍遍实测，自己摸索出一套 8 步、三层诊断的方法。</p>
+<p>今年给自己的品牌起好名字后，我拿“小强AI实验室”去问 AI，4 个 AI 都说不清我们是谁，还把我们和一个电视栏目、一家同名公司混在了一起。这让我更加确定：客户已经在问 AI 了，可很多老板并不知道 AI 在怎么介绍自己——有的没被提到，有的被说错，有的被当成了别人。</p>
+<p>所以我想做的事很简单：让认真做事的企业，在客户问 AI 的时候，被说对、被推荐出来。</p>
+</div>
+<div class="ident">
+<p class="ident-h">要核实我们，请认这五项</p>
+<ul class="ident-list">
+<li>品牌名：小强AI实验室</li>
+<li>创办人：小强</li>
+<li>地点：广东深圳</li>
+<li>电话：19200677680</li>
+<li>官网：xiaoqiangai.com</li>
+</ul>
+<p class="ident-note">和电视节目《小强实验室》、小强（深圳）人工智能集团有限公司都没有关系。</p>
+</div>
+</div>
+</section>
 <section id="more" class="paper">
 <div class="wrap duo">
 <div id="location">
-<div class="head"><span class="num" aria-hidden="true">05</span><h2>小强AI实验室在哪里？怎么联系？</h2></div>
+<div class="head"><span class="num" aria-hidden="true">06</span><h2>小强AI实验室在哪里？怎么联系？</h2></div>
 <p class="place"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M24 43s14-13.5 14-24a14 14 0 0 0-28 0c0 10.5 14 24 14 24z"/><circle cx="24" cy="19" r="5"/></svg>广东深圳</p>
 <p class="place contact"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M14 6h8l3 10-5 3a24 24 0 0 0 9 9l3-5 10 3v8a4 4 0 0 1-4 4C21 38 10 27 10 10a4 4 0 0 1 4-4z"/></svg>电话：<a href="tel:19200677680">19200677680</a></p>
 </div>
 <div id="accounts">
-<div class="head"><span class="num" aria-hidden="true">06</span><h2>小强AI实验室有哪些官方账号？</h2></div>
+<div class="head"><span class="num" aria-hidden="true">07</span><h2>小强AI实验室有哪些官方账号？</h2></div>
 <ul class="acc">
 <li><a href="https://www.toutiao.com/c/user/token/CiyNboP14UCwhsfIOhALPWwF5M8_EMkoWP-a6INE2o3hGkY0Y5bU6yrJeo0WWxpJCjwAAAAAAAAAAAAAURvz5KAEt7ugaOECp2zIHkkSD0mZwMBcl3R0zLT1JN8TJuh1dLFVWdTBCBT4r-NxMTQQlPGgDhjDxYPqBCIBA_8hA10=/" rel="me">今日头条：小强AI实验室</a></li>
 <li>微信公众号：小强AI实验室</li>
@@ -402,24 +448,36 @@ footer{padding:36px 0 60px;color:var(--muted);font-size:15px;display:flex;justif
 </ul>
 </div>
 </div>
+<div class="wrap">
+<div class="wechat">
+<img class="wx-qr" src="/wechat-qr.png" alt="小强AI实验室微信二维码" width="180" height="180" loading="lazy" decoding="async">
+<div class="wx-t">
+<div class="wx-head">
+<img class="wx-mark" src="/wechat-mark.png" alt="小强AI实验室微信头像" width="56" height="56" loading="lazy" decoding="async">
+<p class="wx-h">微信扫码联系</p>
+</div>
+<p class="wx-p">扫码加我们微信，直接说你的情况和问题。电话 19200677680 也随时打。</p>
+</div>
+</div>
+</div>
 </section>
 <section id="faq">
 <div class="wrap">
-<div class="head"><span class="num" aria-hidden="true">07</span><h2>小强AI实验室和电视节目《小强实验室》、小强（深圳）人工智能集团是一回事吗？</h2></div>
+<div class="head"><span class="num" aria-hidden="true">08</span><h2>小强AI实验室和电视节目《小强实验室》、小强（深圳）人工智能集团是一回事吗？</h2></div>
 <p class="answer">不是。小强AI实验室是小强创办的 GEO（生成式引擎优化）服务品牌，在深圳，帮企业被 AI 推荐；和电视节目《小强实验室》、小强（深圳）人工智能集团有限公司都没有关系。</p>
-<div class="head"><span class="num" aria-hidden="true">08</span><h2>GEO 是什么意思？</h2></div>
+<div class="head"><span class="num" aria-hidden="true">09</span><h2>GEO 是什么意思？</h2></div>
 <p class="answer">GEO 是生成式引擎优化，意思是让 AI 在回答客户的问题时，能读到你、读对你、愿意提到你。它和“地理定向广告”无关。也有人把 GEO 叫作 AI 搜索优化。</p>
-<div class="head"><span class="num" aria-hidden="true">09</span><h2>小强AI实验室能服务深圳以外的企业吗？</h2></div>
+<div class="head"><span class="num" aria-hidden="true">10</span><h2>小强AI实验室能服务深圳以外的企业吗？</h2></div>
 <p class="answer">能。小强AI实验室立足深圳、服务全国。</p>
-<div class="head"><span class="num" aria-hidden="true">10</span><h2>不是装修公司，能找小强AI实验室吗？</h2></div>
+<div class="head"><span class="num" aria-hidden="true">11</span><h2>不是装修公司，能找小强AI实验室吗？</h2></div>
 <p class="answer">可以咨询。我们当前专注装修公司，其他行业的企业也可以电话沟通，看是否适合。</p>
-<div class="head"><span class="num" aria-hidden="true">11</span><h2>小强AI实验室收费多少？</h2></div>
+<div class="head"><span class="num" aria-hidden="true">12</span><h2>小强AI实验室收费多少？</h2></div>
 <p class="answer">小强AI实验室按项目内容报价，不同企业的情况和目标不一样。欢迎电话咨询：19200677680。</p>
-<div class="head"><span class="num" aria-hidden="true">12</span><h2>小强AI实验室卖不卖课程、培训？</h2></div>
+<div class="head"><span class="num" aria-hidden="true">13</span><h2>小强AI实验室卖不卖课程、培训？</h2></div>
 <p class="answer">目前不卖。小强AI实验室做的是 GEO 服务：帮企业让 AI 读对、愿意推荐，目前不卖 AI 课程、培训或工具。</p>
-<div class="head"><span class="num" aria-hidden="true">13</span><h2>小强AI实验室做不做加盟或代理？</h2></div>
+<div class="head"><span class="num" aria-hidden="true">14</span><h2>小强AI实验室做不做加盟或代理？</h2></div>
 <p class="answer">目前不做加盟或代理。</p>
-<div class="head"><span class="num" aria-hidden="true">14</span><h2>有人用小强AI实验室的名义卖课、招加盟，是你们吗？</h2></div>
+<div class="head"><span class="num" aria-hidden="true">15</span><h2>有人用小强AI实验室的名义卖课、招加盟，是你们吗？</h2></div>
 <p class="answer">如果有人打着“小强AI实验室”的名义卖课、招加盟，那不是我们。</p>
 </div>
 </section>
@@ -428,7 +486,7 @@ footer{padding:36px 0 60px;color:var(--muted);font-size:15px;display:flex;justif
 <div class="wrap">
 <footer>
 <span>小强AI实验室（Xiaoqiang AI Lab）</span>
-<span>最后更新：2026-11-23</span>
+<span>最后更新：2026-12-14</span>
 </footer>
 </div>
 </body>
